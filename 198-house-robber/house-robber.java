@@ -2,6 +2,8 @@ class Solution {
    
     public int rob(int[] nums) {
 
+        //tabulation technique tc=n,sc=n;
+
         
         int n=nums.length;
         int dp[]=new int[n+1];
